@@ -8,6 +8,8 @@ Inclusion here is not an accusation against any person or organization. It only 
 
 Each entry is a separate investigation track. The source dataset is downloaded through lawful channels, reviewed end to end, and closed with an investigation bulletin. Each bulletin records scope, source context, verification steps, findings, limits, and next steps. A bulletin is a research record, not an accusation by itself.
 
+When an entry contains MP4 video, the audio is transcribed into text and the bulletin describes the conversations and visible context in full, so no relevant spoken content is left out. Personal data is minimized, and unverified claims are marked as unverified.
+
 ## Leak datasets
 
 318 entries.
