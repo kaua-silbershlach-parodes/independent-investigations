@@ -12,6 +12,10 @@ Each entry is a separate investigation track. The source dataset is downloaded t
 
 When an entry contains MP4 video, the audio is transcribed into text and the bulletin describes the conversations and visible context in full, so no relevant spoken content is left out. Personal data is minimized, and unverified claims are marked as unverified.
 
+## Future Oracle AI engine
+
+The reference model is Biblos Tenebraes Treasure: a 17,927-entry library with an Oracle AI search layer over its extracted text. For Independent Investigations, the engine comes only after the bulletins exist. Completed bulletins become the corpus for an Oracle AI engine for this project, enabling semantic search across investigations. Before the bulletins are complete, this repository is an index and bulletin record, not a finished engine.
+
 ## Leak datasets
 
 318 entries.
