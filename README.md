@@ -4,6 +4,10 @@ Independent investigation index. This repository lists dataset names, release st
 
 Inclusion here is not an accusation against any person or organization. It only means the dataset name appears in the source index. This repository does not host leaked contents and does not republish magnet links. The source states that magnet links are available on its main website and torrent list; readers should verify context directly with the source and use lawful channels.
 
+## Investigation bulletins
+
+Each entry is a separate investigation track. The source dataset is downloaded through lawful channels, reviewed end to end, and closed with an investigation bulletin. Each bulletin records scope, source context, verification steps, findings, limits, and next steps. A bulletin is a research record, not an accusation by itself.
+
 ## Leak datasets
 
 318 entries.
