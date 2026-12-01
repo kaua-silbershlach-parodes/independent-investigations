@@ -1,6 +1,10 @@
-# awesome-corrupt-officers
+# Awesome Corrupt Officers
 
-list by all corrupts to investigation
+Independent investigation index. This repository lists dataset names, release status and dates appearing in the DDoSecrets Public Data Server index.
+
+Inclusion here is not an accusation against any person or organization. It only means the dataset name appears in the source index. This repository does not host leaked contents and does not republish magnet links. The source states that magnet links are available on its main website and torrent list; readers should verify context directly with the source and use lawful channels.
+
+FOR589 and Morningstar are investigation references only; they are not evidence against any listed name.
 
 ## Leak datasets
 
