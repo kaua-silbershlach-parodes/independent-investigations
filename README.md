@@ -16,6 +16,10 @@ When an entry contains MP4 video, the audio is transcribed into text and the bul
 
 The reference model is Biblos Tenebraes Treasure: a 17,927-entry library with an Oracle AI search layer over its extracted text. For Independent Investigations, the engine comes only after the bulletins exist. Completed bulletins become the corpus for an Oracle AI engine for this project, enabling semantic search across investigations. Before the bulletins are complete, this repository is an index and bulletin record, not a finished engine.
 
+## Use case
+
+When the bulletins and the Oracle AI engine are complete, an investigator can ask for every bulletin connected to police surveillance datasets. The engine returns the Flock ALPR camera bulletin, related police and procurement bulletins, MP4 transcript excerpts with timestamps, and a comparison separating verified facts, unverified claims, limits, and open questions. The answer points back to the bulletins instead of treating the index as proof.
+
 ## Leak datasets
 
 318 entries.
