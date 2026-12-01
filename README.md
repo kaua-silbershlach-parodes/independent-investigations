@@ -10,6 +10,8 @@ The DDoSecrets index is monitored recurrently for new leaks. New entries are add
 
 Each entry is a separate investigation track. The source dataset is downloaded through lawful channels, reviewed end to end, and closed with an investigation bulletin. Each bulletin records scope, source context, verification steps, findings, limits, and next steps. A bulletin is a research record, not an accusation by itself.
 
+Each bulletin is delivered as a PDF executive summary, not as a Markdown file.
+
 When an entry contains MP4 video, the audio is transcribed into text and the bulletin describes the conversations and visible context in full, so no relevant spoken content is left out. Personal data is minimized, and unverified claims are marked as unverified.
 
 ## Future Oracle AI engine
@@ -26,14 +28,12 @@ Example output after the bulletins and engine are complete:
 
 ```text
 1. [inv-flock-alpr] Flock ALPR camera
-   bulletins/flock-alpr-camera.md
+   bulletins/flock-alpr-camera.pdf
 2. [inv-police-procurement] Police surveillance procurement
-   bulletins/police-surveillance-procurement.md
+   bulletins/police-surveillance-procurement.pdf
 3. [inv-mp4-transcripts] MP4 conversation transcripts
-   bulletins/mp4-transcripts.md
+   bulletins/mp4-transcripts.pdf
 ```
-
-The answer separates verified facts, unverified claims, limits, and open questions, and points back to the bulletins instead of treating the index as proof.
 
 ## Leak datasets
 
