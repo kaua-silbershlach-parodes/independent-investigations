@@ -1,4 +1,4 @@
-# Awesome Corrupt Officers
+# Independent Investigations
 
 Independent investigation index. This repository lists dataset names, release status and dates appearing in the DDoSecrets Public Data Server index.
 
