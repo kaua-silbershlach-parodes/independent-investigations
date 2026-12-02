@@ -14,6 +14,16 @@ Each bulletin is delivered as a PDF executive summary, not as a Markdown file.
 
 When an entry contains MP4 video, the audio is transcribed into text and the bulletin describes the conversations and visible context in full, so no relevant spoken content is left out. Personal data is minimized, and unverified claims are marked as unverified.
 
+## Automatic PDF generation
+
+Bulletins are generated automatically from a template, not written by hand one by one. The generator in `tools/generate_bulletin.py` builds a clean template once - a cover page, an investigation-details page, and a findings page - then fills that layout for each entry with its metadata (name, release status, source date, source) and, once the investigation exists, its findings. The same template method is used across A Elite Estrangeira reporting: normalize the metadata, write the cover, write the details, write the results table, and resolve the output file, so every report has the same structure and nothing depends on manual formatting.
+
+```bash
+python tools/generate_bulletin.py entry.json bulletins/<entry>.pdf
+```
+
+The generator works from metadata only: it never reads leaked contents and never writes magnet links. A bulletin generated before its investigation starts says so explicitly and is regenerated automatically when findings exist.
+
 ## Future Oracle AI engine
 
 The reference model is Biblos Tenebraes Treasure: a 17,927-entry library with an Oracle AI search layer over its extracted text. For Independent Investigations, the engine comes only after the bulletins exist. Completed bulletins become the corpus for an Oracle AI engine for this project, enabling semantic search across investigations. Before the bulletins are complete, this repository is an index and bulletin record, not a finished engine.
@@ -37,7 +47,7 @@ Example output after the bulletins and engine are complete:
 
 ## Leak datasets
 
-318 entries.
+320 entries.
 
 | File Name | Release Page | Magnet Link | Date |
 |---|---|---|---|
@@ -340,6 +350,7 @@ Example output after the bulletins and engine are complete:
 | technotec/ | Article | Magnet | 2024-01-23 05:46:00 |
 | tejucana/ | Article | Magnet | 2024-01-23 05:47:00 |
 | Tendertech/ | Article | Magnet | 2024-01-23 05:48:00 |
+| Tesla.Sexy harassment and doxing/ | Article | Magnet | 2025-02-21 16:56:47 |
 | Thozis Corp/ | Article | Magnet | 2024-01-23 05:52:00 |
 | TIME Magazine Vault/ | Article | Magnet | 2024-01-23 05:43:00 |
 | Trump Mobile/ | Article | Magnet | 2026-10-05 14:27:00 |
@@ -350,6 +361,7 @@ Example output after the bulletins and engine are complete:
 | Tzipi Livni mobile/ | Article | Magnet | 2026-10-15 00:49:00 |
 | United Northern and Southern Knights of the Ku Klux Klan/ | Article | Magnet | 2023-08-01 06:05:00 |
 | Varela Leaks/ | Article | Magnet | 2024-01-22 21:14:00 |
+| Vered Haimovich emails/ | Article | Magnet | 2026-04-12 20:28:00 |
 | Very English Coop d'Etat/ | Article | Magnet | 2024-01-22 21:11:00 |
 | VGTRK/ | Article | Magnet | 2024-01-22 21:17:00 |
 | Virginia Department of Military Affairs/ | Article | Magnet | 2024-01-22 21:07:00 |
